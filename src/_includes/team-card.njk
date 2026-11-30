@@ -4,7 +4,7 @@
   <img class="tc-img" src="/bilder/team/{{ p.photo }}-card.jpg" alt="{{ p.name }}" loading="lazy">
 {%- else -%}
 <div class="team-card">
-  <div class="tc-placeholder">{{ p.initials }}</div>
+  {% if p.photo %}<img class="tc-img" src="/bilder/team/{{ p.photo }}-card.jpg" alt="{{ p.name }}" loading="lazy">{% else %}<div class="tc-placeholder">{{ p.initials }}</div>{% endif %}
 {%- endif %}
   <div class="tc-overlay">
     <div class="tc-name">{{ p.name }}</div>
