@@ -318,10 +318,31 @@
     "photo": "barbara-wessel",
     "since": "Rechtsanwältin seit 2002",
     "titles": [],
-    "bio": [],
+    "bio": [
+      {
+        "title": "Aufenthalts- und Asylrecht",
+        "text": [
+          "Der Schwerpunkt meiner Tätigkeit als Rechtsanwältin liegt im Aufenthalts- und Asylrecht. Hier begleite und vertrete ich Geflüchtete von ihrer Ankunft in Deutschland bis zum Erhalt eines dauerhaften Schutzes und verteidige sie gegen Abschiebungen nach dem Dublin-Verfahren oder in ihre Herkunftsländer.",
+          "Neben meiner vertieften Spezialisierung auf eine Reihe von Herkunftsländern bin ich seit vielen Jahren vor allem für queere Geflüchtete aktiv.",
+          "Über das Flüchtlingsrecht hinaus bin ich beim drohenden Verlust des Aufenthalts tätig und kümmere mich um die Verbesserung des rechtlichen Status hier lebender Menschen mit Migrationsgeschichte. So berate und vertrete ich beim humanitären Aufenthalt, im Visumsverfahren, beim Familiennachzug, zu Arbeitsmigration, zu Künstler*innen- und Studierendenvisa, zu den Rechten von Staatsangehörigen anderer EU-Länder und ihrer Angehörigen sowie bei Einbürgerungen."
+        ]
+      },
+      {
+        "title": "Familienrecht",
+        "text": [
+          "Im Familienrecht liegt mein Schwerpunkt auf der Beratung und Vertretung gleichgeschlechtlicher Paare – nichtehelicher Paare ebenso wie Ehepaare – in Fragen zu Trennung und Scheidung, zur elterlichen Sorge und zu den Möglichkeiten der Stiefkindadoption.",
+          "Immer im Blick habe ich Fragen des Aufenthalts, die sich gegebenenfalls an eine Trennung anschließen. Wegen meiner Tätigkeit im Aufenthaltsrecht bildet die Beratung binationaler Paare einen weiteren Schwerpunkt."
+        ]
+      }
+    ],
     "stations": [],
     "membershipsIntro": "",
-    "memberships": [],
+    "memberships": [
+      "Ich berate regelmäßig beim Lesben- und Schwulenverband in Deutschland und bei der Lesbenberatung Berlin e.V. zu allen asyl-, aufenthalts- und familienrechtlichen Fragen.",
+      "Ich bin Mitglied im <a href=\"https://www.rav.de/\">Republikanischen Anwältinnen- und Anwälteverein (RAV)</a>.",
+      "Ich bin Mitglied im <a href=\"https://anwaltverein.de/\">Deutschen Anwaltverein (DAV)</a>, Arbeitsgemeinschaft Asyl- und Ausländerrecht.",
+      "Ich bin Mitglied im <a href=\"https://fluechtlingsrat-berlin.de/\">Flüchtlingsrat Berlin</a>."
+    ],
     "areas": [
       "asyl",
       "familie"
@@ -336,10 +357,10 @@
     "email": "wessel@anwaeltinnen.berlin",
     "areaNotes": {
       "asyl": [
-        "Migrationsrecht, insbesondere Asylrecht"
+        "Asylverfahren, Aufenthalt, Familiennachzug, Einbürgerung"
       ],
       "familie": [
-        "Familienrecht für binationale queere Familienkonstellationen"
+        "Familienrecht für queere und binationale Paare"
       ]
     }
   }
