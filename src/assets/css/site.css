@@ -334,10 +334,10 @@ blockquote { max-width: 640px; text-wrap: balance; }
 
 /* ---- Entwurf Farbwelt: Flächen in sehr hellen Tönen der fünf Rechtsgebiets-Farben ----
    Alle getönten Flächen haben immer denselben Ton; er wechselt in der Reihenfolge der
-   Rechtsgebiete, 10 Sekunden je Farbe. Bei "Bewegung reduzieren" bleibt es beim Flieder. */
+   Rechtsgebiete, 17 Sekunden je Farbe. Bei "Bewegung reduzieren" bleibt es beim Flieder. */
 .quote-section, .wie, .facts-band, .city, .person-photo img { background-color: #f7e6f9; }
 @media (prefers-reduced-motion: no-preference) {
-  .quote-section, .wie, .facts-band { animation: farbton 50s linear infinite; }
+  .quote-section, .wie, .facts-band { animation: farbton 85s linear infinite; }
 }
 @keyframes farbton {
   0%, 100% { background-color: #fffedb; }
@@ -350,3 +350,6 @@ blockquote { max-width: 640px; text-wrap: balance; }
 .pill { border-color: rgba(26, 26, 24, 0.18); }
 .mobile-drawer ul li, .mobile-drawer ul li:first-child { border-color: #ecebee; }
 .nav-dropdown a:hover, .mob-lang-opt:hover { background: #f5f4f7; }
+
+/* Porträts fast schwarz-weiß: nur ein Rest Farbe bleibt */
+.tc-img, .person-photo img { filter: saturate(0.18); }
