@@ -15,9 +15,6 @@ eleventyComputed:
     <div class="person">
       <div>
         <h1>{{ p.name }}</h1>
-        {% if p.titles.length %}
-        <p class="person-meta">{{ p.titles | join('<br>') | safe }}</p>
-        {% endif %}
 
         {% for sec in p.bio %}
         <h2>{{ sec.title }}</h2>
@@ -46,12 +43,12 @@ eleventyComputed:
     <div class="facts">
       <div>
         <div class="block-label">Rechtsgebiete</div>
-        <ul>
+        <ul class="area-list">
           {% for s in p.areas %}{% set a = rechtsgebiete | area(s) %}
-          <li><a class="area-link" href="/rechtsgebiete/{{ a.slug }}/" style="border:0"><span class="dot dot-pulse" style="--c:{{ a.color }};animation-delay:{{ loop.index0 | breath }}"></span><span style="border-bottom:0.5px solid #bbb">{{ a.name }}</span></a></li>
+          <li><a class="area-link" href="/rechtsgebiete/{{ a.slug }}/" style="border:0"><span class="dot dot-pulse" style="--c:{{ a.color }};animation-delay:{{ loop.index0 | breath }}"></span><span style="border-bottom:0.5px solid #bbb">{{ a.name }}</span></a>
+            {% if p.areaNotes[s] %}<p class="area-note">{{ p.areaNotes[s] | join(', ') }}</p>{% endif %}</li>
           {% endfor %}
         </ul>
-        <ul class="person-focus">{% for f in p.focus %}<li>{{ f }}</li>{% endfor %}</ul>
       </div>
       {% if p.languages %}
       <div>

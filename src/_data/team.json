@@ -40,7 +40,13 @@
     "languages": "Deutsch und Englisch",
     "phone": "030 62 20 17 48",
     "phoneHref": "+493062201748",
-    "email": "clemm@anwaeltinnen.berlin"
+    "email": "clemm@anwaeltinnen.berlin",
+    "areaNotes": {
+      "strafverteidigung": [
+        "Strafrecht, insbesondere Nebenklage",
+        "Gewaltschutz"
+      ]
+    }
   },
   {
     "slug": "valeska-knarr",
@@ -92,7 +98,16 @@
     "languages": "Deutsch und Englisch",
     "phone": "030 39 80 86 85",
     "phoneHref": "+493039808685",
-    "email": "knarr@anwaeltinnen.berlin"
+    "email": "knarr@anwaeltinnen.berlin",
+    "areaNotes": {
+      "strafverteidigung": [
+        "Strafrecht, insbesondere Nebenklage",
+        "Gewaltschutz"
+      ],
+      "familie": [
+        "Sorge- und Umgangsrecht, Scheidung"
+      ]
+    }
   },
   {
     "slug": "maria-kroepfl",
@@ -135,7 +150,13 @@
     "languages": "Deutsch und Englisch",
     "phone": "030 39 80 86 84",
     "phoneHref": "+493039808684",
-    "email": "kroepfl@anwaeltinnen.berlin"
+    "email": "kroepfl@anwaeltinnen.berlin",
+    "areaNotes": {
+      "strafverteidigung": [
+        "Strafrecht, insbesondere Nebenklage",
+        "Gewaltschutz"
+      ]
+    }
   },
   {
     "slug": "leo-passler",
@@ -158,7 +179,8 @@
     "languages": "",
     "phone": "",
     "phoneHref": "",
-    "email": ""
+    "email": "",
+    "areaNotes": {}
   },
   {
     "slug": "barbara-petersen",
@@ -195,7 +217,12 @@
     "languages": "Deutsch und Englisch",
     "phone": "030 39 80 86 62",
     "phoneHref": "+493039808662",
-    "email": "mail@barbara-petersen.de"
+    "email": "mail@barbara-petersen.de",
+    "areaNotes": {
+      "strafverteidigung": [
+        "Strafrecht, insbesondere Nebenklage"
+      ]
+    }
   },
   {
     "slug": "mareike-sierk",
@@ -221,7 +248,13 @@
     "languages": "",
     "phone": "",
     "phoneHref": "",
-    "email": ""
+    "email": "",
+    "areaNotes": {
+      "strafverteidigung": [
+        "Strafrecht, insbesondere Nebenklage",
+        "Gewaltschutz"
+      ]
+    }
   },
   {
     "slug": "inken-stern",
@@ -248,7 +281,12 @@
     "languages": "Deutsch und Englisch",
     "phone": "030 39 80 86 64",
     "phoneHref": "+493039808664",
-    "email": "stern@anwaeltinnen.berlin"
+    "email": "stern@anwaeltinnen.berlin",
+    "areaNotes": {
+      "asyl": [
+        "Migrationsrecht, insbesondere Asylrecht"
+      ]
+    }
   },
   {
     "slug": "barbara-wessel",
@@ -273,6 +311,14 @@
     "languages": "Deutsch, Englisch und Französisch",
     "phone": "030 39 80 86 65",
     "phoneHref": "+493039808665",
-    "email": "wessel@anwaeltinnen.berlin"
+    "email": "wessel@anwaeltinnen.berlin",
+    "areaNotes": {
+      "asyl": [
+        "Migrationsrecht, insbesondere Asylrecht"
+      ],
+      "familie": [
+        "Familienrecht für binationale queere Familienkonstellationen"
+      ]
+    }
   }
 ]
