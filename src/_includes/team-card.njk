@@ -1,10 +1,10 @@
 {%- set c = idx | default(0) -%}
 {%- if p.published -%}
 <a class="team-card" href="/team/{{ p.slug }}/">
-  <img class="tc-img" src="/bilder/team/{{ p.photo }}-card.jpg" alt="{{ p.name }}" loading="lazy">
+  <img class="tc-img" src="/bilder/team/{{ p.photo }}-card.jpg?v={{ buildId }}" alt="{{ p.name }}" loading="lazy">
 {%- else -%}
 <div class="team-card">
-  {% if p.photo %}<img class="tc-img" src="/bilder/team/{{ p.photo }}-card.jpg" alt="{{ p.name }}" loading="lazy">{% else %}<div class="tc-placeholder">{{ p.initials }}</div>{% endif %}
+  {% if p.photo %}<img class="tc-img" src="/bilder/team/{{ p.photo }}-card.jpg?v={{ buildId }}" alt="{{ p.name }}" loading="lazy">{% else %}<div class="tc-placeholder">{{ p.initials }}</div>{% endif %}
 {%- endif %}
   <div class="tc-overlay">
     <div class="tc-name">{{ p.name }}</div>

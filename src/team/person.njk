@@ -32,7 +32,7 @@ eleventyComputed:
         {% endif %}
       </div>
       <div class="person-photo">
-        <img src="/bilder/team/{{ p.photo }}.jpg" alt="Porträt {{ p.name }}" width="1200" height="1500">
+        <img src="/bilder/team/{{ p.photo }}.jpg?v={{ buildId }}" alt="Porträt {{ p.name }}" width="1200" height="1500">
       </div>
     </div>
   </div>
