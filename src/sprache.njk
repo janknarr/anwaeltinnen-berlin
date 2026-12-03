@@ -1,0 +1,45 @@
+---
+layout: base.njk
+pagination:
+  data: sprachen
+  size: 1
+  alias: lp
+permalink: "/{{ lp.slug }}/"
+hideContact: true
+eleventyComputed:
+  title: "{{ lp.title }}"
+  description: "{{ lp.description }}"
+---
+<section class="page">
+  <div class="page-inner">
+    <h1>{{ lp.title }}</h1>
+    <div class="prose lang-intro">
+      <p>{{ lp.intro }}</p>
+      <p class="lang-note">{{ lp.note }}</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="block-label">{{ lp.labels.address }}</div>
+        <p><span dir="ltr">{{ site.name }}</span><br>{{ lp.labels.office }}<br><span dir="ltr">{{ site.address.line1 }}</span><br><span dir="ltr">{{ site.address.line2 }}</span></p>
+        <p style="margin-top:0.5rem"><a href="{{ site.address.mapUrl }}">{{ lp.labels.map }}</a></p>
+
+        <div class="block-label">{{ lp.labels.phone }}</div>
+        <p><a href="tel:{{ site.phoneHref }}" dir="ltr">{{ site.phone }}</a></p>
+        <div class="block-label">{{ lp.labels.fax }}</div>
+        <p><span dir="ltr">{{ site.fax }}</span></p>
+        <div class="block-label">{{ lp.labels.email }}</div>
+        <p>{{ lp.labels.mailNote }}<br><span dir="ltr">{{ lp.mailPattern }}</span></p>
+      </div>
+      <div>
+        <div class="block-label">{{ lp.labels.hours }}</div>
+        <dl class="hours">{% for h in lp.hours %}<dt>{{ h[0] }}</dt><dd>{{ h[1] }}</dd>{% endfor %}</dl>
+
+        <div class="block-label">{{ lp.labels.access }}</div>
+        <p>{% for x in lp.access %}{{ x }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+
+        <div class="block-label">{{ lp.labels.transit }}</div>
+        <p>{% for x in lp.transit %}{{ x }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+      </div>
+    </div>
+  </div>
+</section>

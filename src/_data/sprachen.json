@@ -1,0 +1,226 @@
+[
+  {
+    "code": "EN",
+    "lang": "en",
+    "dir": "ltr",
+    "slug": "en",
+    "name": "English",
+    "title": "Contact & opening hours",
+    "description": "Law office collective anwält*innen berlin, Potsdamer Straße 143, 10783 Berlin – phone, opening hours and directions.",
+    "intro": "You can reach us through our office in Berlin-Schöneberg.",
+    "note": "The rest of this website is currently available in German only.",
+    "labels": {
+      "address": "Postal and visiting address",
+      "office": "Law office collective",
+      "map": "View on map →",
+      "phone": "Phone",
+      "fax": "Fax",
+      "email": "Email",
+      "mailNote": "Please contact the respective lawyer directly at:",
+      "hours": "Opening hours",
+      "access": "Getting here",
+      "transit": "Public transport"
+    },
+    "hours": [
+      [
+        "Monday",
+        "10:00–13:00"
+      ],
+      [
+        "Tuesday & Thursday",
+        "10:00–13:00 and 14:00–17:00"
+      ],
+      [
+        "Friday",
+        "10:00–13:00"
+      ],
+      [
+        "Wednesday",
+        "closed"
+      ]
+    ],
+    "access": [
+      "Potsdamer Straße, near Bülowstraße underground station",
+      "3rd floor (3. OG), lift available"
+    ],
+    "transit": [
+      "Underground station Bülowstraße",
+      "Underground: U2",
+      "Bus: M19, M48, M85, 106, 187"
+    ],
+    "mailPattern": "[surname]@anwaeltinnen.berlin",
+    "footer": {
+      "impressum": "Legal notice",
+      "datenschutz": "Privacy policy",
+      "downloads": "Downloads"
+    }
+  },
+  {
+    "code": "TR",
+    "lang": "tr",
+    "dir": "ltr",
+    "slug": "tr",
+    "name": "Türkçe",
+    "title": "İletişim ve çalışma saatleri",
+    "description": "anwält*innen berlin ortak avukatlık bürosu, Potsdamer Straße 143, 10783 Berlin – telefon, çalışma saatleri ve ulaşım.",
+    "intro": "Bize Berlin-Schöneberg’deki büromuz üzerinden ulaşabilirsiniz.",
+    "note": "Web sitemizin diğer bölümleri şu anda yalnızca Almanca olarak sunulmaktadır.",
+    "labels": {
+      "address": "Posta ve ziyaret adresi",
+      "office": "Ortak avukatlık bürosu",
+      "map": "Haritada göster →",
+      "phone": "Telefon",
+      "fax": "Faks",
+      "email": "E-posta",
+      "mailNote": "Lütfen doğrudan ilgili avukata şu adresten ulaşın:",
+      "hours": "Çalışma saatleri",
+      "access": "Ulaşım",
+      "transit": "Toplu taşıma"
+    },
+    "hours": [
+      [
+        "Pazartesi",
+        "10:00–13:00"
+      ],
+      [
+        "Salı ve Perşembe",
+        "10:00–13:00 ve 14:00–17:00"
+      ],
+      [
+        "Cuma",
+        "10:00–13:00"
+      ],
+      [
+        "Çarşamba",
+        "kapalı"
+      ]
+    ],
+    "access": [
+      "Potsdamer Straße, Bülowstraße metro istasyonu hizasında",
+      "3. kat, asansör mevcut"
+    ],
+    "transit": [
+      "Bülowstraße metro istasyonu",
+      "Metro: U2",
+      "Otobüs: M19, M48, M85, 106, 187"
+    ],
+    "mailPattern": "[soyadı]@anwaeltinnen.berlin",
+    "footer": {
+      "impressum": "Künye",
+      "datenschutz": "Gizlilik politikası",
+      "downloads": "İndirmeler"
+    }
+  },
+  {
+    "code": "RU",
+    "lang": "ru",
+    "dir": "ltr",
+    "slug": "ru",
+    "name": "Русский",
+    "title": "Контакты и часы работы",
+    "description": "Адвокатское объединение anwält*innen berlin, Potsdamer Straße 143, 10783 Berlin – телефон, часы работы и как добраться.",
+    "intro": "Вы можете связаться с нами через наше бюро в берлинском районе Шёнеберг.",
+    "note": "Остальные разделы сайта пока доступны только на немецком языке.",
+    "labels": {
+      "address": "Почтовый адрес и адрес для посещений",
+      "office": "Адвокатское объединение",
+      "map": "Показать на карте →",
+      "phone": "Телефон",
+      "fax": "Факс",
+      "email": "Эл. почта",
+      "mailNote": "Пожалуйста, обращайтесь напрямую к нужному адвокату по адресу:",
+      "hours": "Часы работы",
+      "access": "Как нас найти",
+      "transit": "Общественный транспорт"
+    },
+    "hours": [
+      [
+        "Понедельник",
+        "10:00–13:00"
+      ],
+      [
+        "Вторник и четверг",
+        "10:00–13:00 и 14:00–17:00"
+      ],
+      [
+        "Пятница",
+        "10:00–13:00"
+      ],
+      [
+        "Среда",
+        "закрыто"
+      ]
+    ],
+    "access": [
+      "Potsdamer Straße, рядом со станцией метро Bülowstraße",
+      "3-й верхний этаж (3. OG), есть лифт"
+    ],
+    "transit": [
+      "Станция метро Bülowstraße",
+      "Метро: U2",
+      "Автобус: M19, M48, M85, 106, 187"
+    ],
+    "mailPattern": "[фамилия]@anwaeltinnen.berlin",
+    "footer": {
+      "impressum": "Выходные данные",
+      "datenschutz": "Защита данных",
+      "downloads": "Загрузки"
+    }
+  },
+  {
+    "code": "AR",
+    "lang": "ar",
+    "dir": "rtl",
+    "slug": "ar",
+    "name": "العربية",
+    "title": "الاتصال وساعات العمل",
+    "description": "مكتب المحاميات والمحامين المشترك anwält*innen berlin، Potsdamer Straße 143, 10783 Berlin – الهاتف وساعات العمل وطريقة الوصول.",
+    "intro": "يمكنكم التواصل معنا عبر مكتبنا في برلين-شونيبرغ.",
+    "note": "بقية صفحات الموقع متاحة حالياً باللغة الألمانية فقط.",
+    "labels": {
+      "address": "العنوان البريدي وعنوان الزيارة",
+      "office": "مكتب محاماة مشترك",
+      "map": "عرض على الخريطة ←",
+      "phone": "الهاتف",
+      "fax": "الفاكس",
+      "email": "البريد الإلكتروني",
+      "mailNote": "يرجى التواصل مباشرةً مع المحامية أو المحامي المعني عبر:",
+      "hours": "ساعات العمل",
+      "access": "الوصول إلينا",
+      "transit": "المواصلات العامة"
+    },
+    "hours": [
+      [
+        "الإثنين",
+        "⁦10:00–13:00⁩"
+      ],
+      [
+        "الثلاثاء والخميس",
+        "⁦10:00–13:00⁩ و ⁦14:00–17:00⁩"
+      ],
+      [
+        "الجمعة",
+        "⁦10:00–13:00⁩"
+      ],
+      [
+        "الأربعاء",
+        "مغلق"
+      ]
+    ],
+    "access": [
+      "⁦Potsdamer Straße⁩، بالقرب من محطة مترو ⁦Bülowstraße⁩",
+      "الطابق الثالث، يوجد مصعد"
+    ],
+    "transit": [
+      "محطة المترو ⁦Bülowstraße⁩",
+      "المترو: ⁦U2⁩",
+      "الحافلات: ⁦M19, M48, M85, 106, 187⁩"
+    ],
+    "mailPattern": "[اسم العائلة]@anwaeltinnen.berlin",
+    "footer": {
+      "impressum": "بيانات الناشر",
+      "datenschutz": "حماية البيانات",
+      "downloads": "التنزيلات"
+    }
+  }
+]

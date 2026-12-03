@@ -17,12 +17,6 @@
   var langWrap = document.getElementById('mobLangWrap');
   var langBtn = document.getElementById('mobLangBtn');
   var body = document.body;
-  var soon = {
-    EN: 'This language version is coming soon.',
-    TR: 'Bu dil sürümü yakında gelecek.',
-    RU: 'Эта языковая версия скоро появится.',
-    AR: 'هذه النسخة اللغوية قادمة قريباً.'
-  };
 
   function closeDrawer() {
     drawer.classList.remove('open');
@@ -50,23 +44,6 @@
   langBtn.addEventListener('click', function (e) {
     e.stopPropagation();
     if (langWrap.classList.toggle('open')) closeDrawer();
-  });
-
-  document.querySelectorAll('.mob-lang-opt').forEach(function (opt) {
-    opt.addEventListener('click', function (e) {
-      e.stopPropagation();
-      var lang = this.getAttribute('data-lang');
-      langWrap.classList.remove('open');
-      if (soon[lang]) setTimeout(function () { alert(soon[lang]); }, 100);
-    });
-  });
-
-  document.querySelectorAll('.lang-desktop span:not(.active)').forEach(function (el) {
-    el.style.cursor = 'pointer';
-    el.addEventListener('click', function () {
-      var lang = this.getAttribute('data-lang') || this.textContent.trim();
-      if (soon[lang]) alert(soon[lang]);
-    });
   });
 
   document.addEventListener('click', function (e) {
