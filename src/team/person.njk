@@ -7,7 +7,7 @@ pagination:
 permalink: "/team/{{ p.slug }}/"
 eleventyComputed:
   title: "{{ p.name }}"
-  description: "{{ p.name }}, {{ p.since or 'Rechtsanwält*in' }} – {{ p.focus | join(', ') }}. Bürogemeinschaft anwält*innen berlin."
+  description: "{{ p.name }}, Rechtsanwält*in – {{ p.focus | join(', ') }}. Bürogemeinschaft anwält*innen berlin."
 ---
 <section class="page">
   <div class="page-inner">
@@ -15,8 +15,8 @@ eleventyComputed:
     <div class="person">
       <div>
         <h1>{{ p.name }}</h1>
-        {% if p.since or p.titles.length %}
-        <p class="person-meta">{% if p.since %}{{ p.since }}{% endif %}{% for t in p.titles %}<br>{{ t }}{% endfor %}</p>
+        {% if p.titles.length %}
+        <p class="person-meta">{{ p.titles | join('<br>') | safe }}</p>
         {% endif %}
 
         {% for sec in p.bio %}
