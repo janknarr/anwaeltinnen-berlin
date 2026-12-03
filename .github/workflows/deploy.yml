@@ -27,6 +27,7 @@ jobs:
       - run: npm run build
         env:
           PATH_PREFIX: /anwaeltinnen-berlin/
+          SITE_URL: https://janknarr.github.io/anwaeltinnen-berlin
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
