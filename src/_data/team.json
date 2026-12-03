@@ -111,7 +111,7 @@
     "slug": "mareike-sierk",
     "name": "Mareike Sierk",
     "initials": "MS",
-    "published": false,
+    "published": true,
     "photo": "mareike-sierk",
     "areas": [
       "strafverteidigung",
@@ -121,20 +121,40 @@
       "Strafrecht, insbesondere Nebenklage",
       "Familienrecht",
       "Gewaltschutz"
-    ]
+    ],
+    "since": "",
+    "titles": [],
+    "bio": [],
+    "stations": [],
+    "membershipsIntro": "",
+    "memberships": [],
+    "languages": "",
+    "phone": "",
+    "phoneHref": "",
+    "email": ""
   },
   {
     "slug": "leo-passler",
     "name": "Leo Paßler",
     "initials": "LP",
-    "published": false,
+    "published": true,
     "photo": "leo-passler",
     "areas": [
       "asyl"
     ],
     "focus": [
       "Asyl- und Aufenthaltsrecht"
-    ]
+    ],
+    "since": "",
+    "titles": [],
+    "bio": [],
+    "stations": [],
+    "membershipsIntro": "",
+    "memberships": [],
+    "languages": "",
+    "phone": "",
+    "phoneHref": "",
+    "email": ""
   },
   {
     "slug": "barbara-petersen",
