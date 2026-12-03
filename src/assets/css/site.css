@@ -331,3 +331,22 @@ footer[dir="rtl"] a { margin-left: 0; margin-right: 1.5rem; }
 
 /* Zitat: schmaler und ausgewogen umbrochen, damit keine einzelne kurze Schlusszeile entsteht */
 blockquote { max-width: 640px; text-wrap: balance; }
+
+/* ---- Entwurf Farbwelt: Flächen in sehr hellen Tönen der fünf Rechtsgebiets-Farben ----
+   Alle getönten Flächen haben immer denselben Ton; er wechselt in der Reihenfolge der
+   Rechtsgebiete, 10 Sekunden je Farbe. Bei "Bewegung reduzieren" bleibt es beim Flieder. */
+.quote-section, .wie, .facts-band, .city, .person-photo img { background-color: #f7e6f9; }
+@media (prefers-reduced-motion: no-preference) {
+  .quote-section, .wie, .facts-band { animation: farbton 50s linear infinite; }
+}
+@keyframes farbton {
+  0%, 100% { background-color: #fffedb; }
+  20% { background-color: #f7e6f9; }
+  40% { background-color: #d9f2ee; }
+  60% { background-color: #ffe5ed; }
+  80% { background-color: #dcfee2; }
+}
+.team-section { background: #29282d; }
+.pill { border-color: rgba(26, 26, 24, 0.18); }
+.mobile-drawer ul li, .mobile-drawer ul li:first-child { border-color: #ecebee; }
+.nav-dropdown a:hover, .mob-lang-opt:hover { background: #f5f4f7; }
