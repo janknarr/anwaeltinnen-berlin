@@ -12,6 +12,9 @@ export default function (eleventyConfig) {
   // Absolute Adresse für Vorschaubilder (WhatsApp & Co.); in der Vorschau die GitHub-Adresse
   eleventyConfig.addGlobalData("baseUrl", () => (process.env.SITE_URL || "https://anwaeltinnen.berlin").replace(/\/$/, ""));
 
+  // Versionsnummer für CSS/JS, damit Browser nach jeder Änderung die neue Datei laden
+  eleventyConfig.addGlobalData("buildId", () => Date.now().toString(36));
+
   // Nur veröffentlichte Personen bekommen eine eigene Seite
   eleventyConfig.addGlobalData("people", () =>
     JSON.parse(readFileSync("src/_data/team.json", "utf8")).filter((p) => p.published)
