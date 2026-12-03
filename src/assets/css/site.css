@@ -278,4 +278,4 @@ nav a.logo { text-transform: none; letter-spacing: normal; font-size: 16px; colo
 .area-note { margin: 0.15rem 0 0 calc(10px + 0.6rem); color: #666; font-size: 14px; line-height: 1.5; }
 
 /* Bahnhofsbild weicher: leicht transparent auf Beige, etwas weniger Sättigung */
-.city img { opacity: 0.8; filter: saturate(0.85); }
+.city img { opacity: 0.85; filter: saturate(0.85); }
