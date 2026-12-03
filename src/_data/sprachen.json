@@ -40,15 +40,15 @@
       ]
     ],
     "access": [
-      "Potsdamer Straße, near Bülowstraße underground station",
-      "3rd floor (3. OG), lift available"
+      "Potsdamer Straße, near Bülowstraße U-Bahn station",
+      "3rd floor (3. OG), elevator available"
     ],
     "transit": [
-      "Underground station Bülowstraße",
-      "Underground: U2",
+      "U-Bahn station Bülowstraße",
+      "U-Bahn: U2",
       "Bus: M19, M48, M85, 106, 187"
     ],
-    "mailPattern": "[surname]@anwaeltinnen.berlin",
+    "mailPattern": "[last name]@anwaeltinnen.berlin",
     "footer": {
       "impressum": "Legal notice",
       "datenschutz": "Privacy policy",
