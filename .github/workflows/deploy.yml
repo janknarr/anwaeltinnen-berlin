@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -28,6 +30,21 @@ jobs:
         env:
           PATH_PREFIX: /anwaeltinnen-berlin/
           SITE_URL: https://janknarr.github.io/anwaeltinnen-berlin
+      # Zweite Fassung zum Ausprobieren: Zweig "entwurf" erscheint unter /entwurf/
+      - uses: actions/checkout@v4
+        id: entwurf
+        continue-on-error: true
+        with:
+          ref: entwurf
+          path: entwurf-src
+      - if: steps.entwurf.outcome == 'success'
+        working-directory: entwurf-src
+        run: |
+          npm ci
+          npx @11ty/eleventy --output=../_site/entwurf
+        env:
+          PATH_PREFIX: /anwaeltinnen-berlin/entwurf/
+          SITE_URL: https://janknarr.github.io/anwaeltinnen-berlin/entwurf
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
