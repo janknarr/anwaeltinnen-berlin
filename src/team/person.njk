@@ -19,17 +19,18 @@ eleventyComputed:
         <p class="person-meta">{% if p.since %}{{ p.since }}{% endif %}{% for t in p.titles %}<br>{{ t }}{% endfor %}</p>
         {% endif %}
 
-        {% if p.bio.length %}
-        <div class="prose" style="margin-top:1.5rem">{% for b in p.bio %}<p>{{ b | safe }}</p>{% endfor %}</div>
-        {% endif %}
+        {% for sec in p.bio %}
+        <h2>{{ sec.title }}</h2>
+        <div class="prose">{% for b in sec.text %}<p>{{ b | safe }}</p>{% endfor %}</div>
+        {% endfor %}
 
         {% if p.stations.length %}
-        <div class="block-label">Stationen</div>
+        <h2>Werdegang</h2>
         <dl class="timeline prose">{% for s in p.stations %}<dt>{{ s.year }}</dt><dd>{{ s.text }}</dd>{% endfor %}</dl>
         {% endif %}
 
         {% if p.memberships.length %}
-        <div class="block-label">Mitgliedschaften &amp; Engagement</div>
+        <h2>Mitgliedschaften &amp; Engagement</h2>
         <ul class="plain-list prose">{% for m in p.memberships %}<li>{{ m | safe }}</li>{% endfor %}</ul>
         {% endif %}
       </div>

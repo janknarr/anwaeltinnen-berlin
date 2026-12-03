@@ -11,7 +11,12 @@
       "Fachanwältin für Familienrecht"
     ],
     "bio": [
-      "Geboren 1967, drei Kinder. Studium und Referendariat in Freiburg i. Br. und Berlin."
+      {
+        "title": "Werdegang",
+        "text": [
+          "Geboren 1967, drei Kinder. Studium und Referendariat in Freiburg i. Br. und Berlin."
+        ]
+      }
     ],
     "stations": [],
     "membershipsIntro": "",
@@ -46,10 +51,30 @@
     "since": "Rechtsanwältin seit 2018",
     "titles": [],
     "bio": [
-      "Der Schwerpunkt meiner anwaltlichen Tätigkeit liegt im Strafrecht und im Familienrecht. Ich bin insbesondere auf die Vertretung von Betroffenen und Hinterbliebenen von Gewalt im Rahmen der Nebenklage sowie auf den Gewaltschutz spezialisiert. Mein Fokus liegt auf der Unterstützung Verletzter bei häuslicher und sexualisierter Gewalt sowie Stalking. Häufig spielen dabei geschlechtsspezifische oder rassistische Motive eine Rolle. Einen zunehmend großen Anteil nimmt zudem die Vertretung Betroffener von digitaler Gewalt ein, im öffentlichen wie im privaten Bereich.",
-      "Solche Übergriffe gehen oft mit einem Gefühl der Hilflosigkeit einher. Mein Antrieb ist es, Betroffene umfassend über ihre Rechte aufzuklären und für deren Durchsetzung auf allen Ebenen einzutreten.",
-      "Im Familienrecht berate und vertrete ich Mandant*innen in Fragen des Sorge- und Umgangsrechts. Gerne können Sie sich auch im Rahmen Ihrer Scheidung an mich wenden.",
-      "Ich bin in Berlin geboren und habe hier studiert. Schon im Referendariat habe ich zur langjährigen Bürogemeinschaft von Christina Clemm, Barbara Wessel, Inken Stern und Barbara Petersen gefunden. Nach meinem zweiten Staatsexamen habe ich ab 2018 als angestellte Anwältin bei Christina Clemm in zahlreichen Mandaten Erfahrung gesammelt, bevor ich mich als selbstständige Anwältin in der Bürogemeinschaft niedergelassen habe."
+      {
+        "title": "Schwerpunkte",
+        "text": [
+          "Der Schwerpunkt meiner anwaltlichen Tätigkeit liegt im Strafrecht und im Familienrecht. Ich bin insbesondere auf die Vertretung von Betroffenen und Hinterbliebenen von Gewalt im Rahmen der Nebenklage sowie auf den Gewaltschutz spezialisiert. Mein Fokus liegt auf der Unterstützung Verletzter bei häuslicher und sexualisierter Gewalt sowie Stalking. Häufig spielen dabei geschlechtsspezifische oder rassistische Motive eine Rolle. Einen zunehmend großen Anteil nimmt zudem die Vertretung Betroffener von digitaler Gewalt ein, im öffentlichen wie im privaten Bereich."
+        ]
+      },
+      {
+        "title": "Haltung",
+        "text": [
+          "Solche Übergriffe gehen oft mit einem Gefühl der Hilflosigkeit einher. Mein Antrieb ist es, Betroffene umfassend über ihre Rechte aufzuklären und für deren Durchsetzung auf allen Ebenen einzutreten."
+        ]
+      },
+      {
+        "title": "Familienrecht",
+        "text": [
+          "Im Familienrecht berate und vertrete ich Mandant*innen in Fragen des Sorge- und Umgangsrechts. Gerne können Sie sich auch im Rahmen Ihrer Scheidung an mich wenden."
+        ]
+      },
+      {
+        "title": "Werdegang",
+        "text": [
+          "Ich bin in Berlin geboren und habe hier studiert. Schon im Referendariat habe ich zur langjährigen Bürogemeinschaft von Christina Clemm, Barbara Wessel, Inken Stern und Barbara Petersen gefunden. Nach meinem zweiten Staatsexamen habe ich ab 2018 als angestellte Anwältin bei Christina Clemm in zahlreichen Mandaten Erfahrung gesammelt, bevor ich mich als selbstständige Anwältin in der Bürogemeinschaft niedergelassen habe."
+        ]
+      }
     ],
     "stations": [],
     "membershipsIntro": "",
@@ -83,8 +108,18 @@
     "since": "",
     "titles": [],
     "bio": [
-      "Mit meiner Arbeit will ich Gewaltstrukturen bekämpfen. Dabei ist es mir ein besonderes persönliches und politisches Anliegen, die Rechte queerer Menschen, Frauen und Kinder zu stärken.",
-      "Ich habe Jura studiert, um Menschen dabei unterstützen zu können, für ihre Rechte einzustehen. Als Referendarin habe ich bereits in der Nebenklagevertretung, im Sexualstrafrecht und im Familienrecht gearbeitet und festgestellt, dass ich als feministische Anwältin in diesen Bereichen am wirksamsten meine Ideale umsetzen kann. Die Kombination von Straf- und Familienrecht ermöglicht es mir, umfassend gegen Gewaltausübung vorzugehen und mich für Menschen einzusetzen, deren Rechte gestärkt werden müssen."
+      {
+        "title": "Haltung",
+        "text": [
+          "Mit meiner Arbeit will ich Gewaltstrukturen bekämpfen. Dabei ist es mir ein besonderes persönliches und politisches Anliegen, die Rechte queerer Menschen, Frauen und Kinder zu stärken."
+        ]
+      },
+      {
+        "title": "Werdegang",
+        "text": [
+          "Ich habe Jura studiert, um Menschen dabei unterstützen zu können, für ihre Rechte einzustehen. Als Referendarin habe ich bereits in der Nebenklagevertretung, im Sexualstrafrecht und im Familienrecht gearbeitet und festgestellt, dass ich als feministische Anwältin in diesen Bereichen am wirksamsten meine Ideale umsetzen kann. Die Kombination von Straf- und Familienrecht ermöglicht es mir, umfassend gegen Gewaltausübung vorzugehen und mich für Menschen einzusetzen, deren Rechte gestärkt werden müssen."
+        ]
+      }
     ],
     "stations": [],
     "membershipsIntro": "",
