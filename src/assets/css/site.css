@@ -276,3 +276,32 @@ nav a.logo { text-transform: none; letter-spacing: normal; font-size: 16px; colo
 /* Erläuterung direkt unter dem jeweiligen Rechtsgebiet */
 .area-list li + li { margin-top: 0.9rem; }
 .area-note { margin: 0.15rem 0 0 calc(10px + 0.6rem); color: #666; font-size: 14px; line-height: 1.5; }
+
+/* Animiertes Logo (Variante "Lava"): fünf weiche Farbbälle in den Farben der Rechtsgebiete.
+   Das Original-Logo bleibt als Fallback im SVG und wird gezeigt, wenn Bewegung reduziert ist
+   oder der Browser das Mischen der Farben nicht kann. */
+.logo { position: relative; }
+.logo-mark { display: none; position: absolute; left: 11.5px; top: 11px; width: 1em; height: 1em; font-size: 46px; isolation: isolate; pointer-events: none; }
+.logo-mark i { position: absolute; left: 50%; top: 50%; width: 0.6em; height: 0.6em; margin: -0.3em 0 0 -0.3em; border-radius: 50%; background: var(--c); filter: blur(0.07em); mix-blend-mode: multiply; animation: logo-lava 12s ease-in-out infinite; animation-delay: calc(12s * var(--i) / -5); will-change: transform, opacity; }
+.logo-mark i:nth-child(1) { --c: #fffb86; --i: 0; --a: 0deg; }
+.logo-mark i:nth-child(2) { --c: #e4aaec; --i: 1; --a: 72deg; }
+.logo-mark i:nth-child(3) { --c: #2ab5a0; --i: 2; --a: 144deg; }
+.logo-mark i:nth-child(4) { --c: #ff97b6; --i: 3; --a: 216deg; }
+.logo-mark i:nth-child(5) { --c: #9cfbac; --i: 4; --a: 288deg; }
+@keyframes logo-lava {
+  0%   { transform: rotate(var(--a)) translate(0.19em, 0) scale(0.8, 0.9); border-radius: 50% 44% 56% 48% / 46% 54% 46% 54%; opacity: 0.6; }
+  12%  { transform: rotate(calc(var(--a) + 30deg)) translate(0.02em, 0.03em) scale(1.3, 1.2); border-radius: 46% 54% 44% 56% / 55% 45% 55% 45%; opacity: 1; }
+  30%  { transform: rotate(calc(var(--a) + 110deg)) translate(0.2em, -0.05em) scale(0.95, 0.8); border-radius: 58% 42% 50% 50% / 42% 58% 44% 56%; opacity: 0.75; }
+  55%  { transform: rotate(calc(var(--a) + 190deg)) translate(0.12em, 0.08em) scale(0.65, 0.75); border-radius: 44% 56% 58% 42% / 52% 48% 56% 44%; opacity: 0.5; }
+  80%  { transform: rotate(calc(var(--a) + 300deg)) translate(0.25em, 0) scale(0.85, 0.7); border-radius: 52% 48% 44% 56% / 58% 42% 50% 50%; opacity: 0.6; }
+  100% { transform: rotate(calc(var(--a) + 360deg)) translate(0.19em, 0) scale(0.8, 0.9); border-radius: 50% 44% 56% 48% / 46% 54% 46% 54%; opacity: 0.6; }
+}
+@supports (mix-blend-mode: multiply) {
+  @media (prefers-reduced-motion: no-preference) {
+    .logo-mark { display: block; }
+    .logo svg g { display: none; }
+  }
+}
+@media (max-width: 1100px) {
+  .logo-mark { left: 15.5px; top: 7px; font-size: 29px; }
+}
