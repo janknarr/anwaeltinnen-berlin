@@ -12,9 +12,29 @@
     ],
     "bio": [
       {
-        "title": "Werdegang",
+        "title": "Strafverteidigung",
         "text": [
-          "Geboren 1967, drei Kinder. Studium und Referendariat in Freiburg i. Br. und Berlin."
+          "Als Fachanwältin für Strafrecht bin ich als Strafverteidigerin in Berlin und überregional tätig. Ich verteidige sowohl Erwachsene im allgemeinen Strafrecht als auch Jugendliche und Heranwachsende in Jugendstrafverfahren.",
+          "Ich verteidige im allgemeinen Strafrecht (zum Beispiel bei Diebstahl, Raub oder Körperverletzung), in Kapitalstrafverfahren (zum Beispiel Mord und Totschlag) sowie in sogenannten Terrorismusverfahren und anderen politischen Strafverfahren.",
+          "Wenn Sie verdächtigt werden, eine Straftat begangen zu haben, ist es wichtig, sich möglichst frühzeitig anwaltlichen Rat einzuholen. Gerne berate und vertrete ich Sie vom Beginn des Ermittlungsverfahrens an."
+        ]
+      },
+      {
+        "title": "Nebenklage",
+        "text": [
+          "Außerdem vertrete und berate ich verletzte Kinder und Erwachsene, wenn sie Opfer von Straftaten geworden sind. Meine Schwerpunkte sind hierbei Verfahren wegen sexuellen Missbrauchs und Vergewaltigung, häuslicher Gewalt, Kindesmisshandlung, Stalking sowie rassistisch, rechtsextrem und homophob motivierter Straftaten. Häufig vertrete ich auch Hinterbliebene von Tötungsdelikten.",
+          "Wenn Sie Opfer einer Straftat geworden sind, ist ebenfalls eine frühzeitige Beratung sinnvoll. Ich berate Sie gerne schon zur Frage der Anzeigenerstattung und vertrete Sie im Strafverfahren in der Nebenklage oder als Zeugenbeistand. Zur Durchsetzung von Schadensersatz- und Schmerzensgeldansprüchen stelle ich auch sogenannte Adhäsionsanträge für Sie.",
+          "Im sogenannten <a href=\"https://www.nsu-watch.info/\">NSU-Verfahren</a> habe ich eine Verletzte vertreten.",
+          "Ich werde auch in Gewaltschutzverfahren, bei der Geltendmachung von Schmerzensgeld- und Schadensersatzansprüchen vor Zivilgerichten und bei der Verfolgung von Ansprüchen nach dem Opferentschädigungsgesetz tätig."
+        ]
+      },
+      {
+        "title": "Familienrecht",
+        "text": [
+          "Als Fachanwältin für Familienrecht berate und vertrete ich Sie bei allen Fragen zu Trennung und Scheidung sowie zur Aufhebung von eingetragenen Lebenspartnerschaften oder nichtehelichen Partnerschaften.",
+          "Ich berate und vertrete Sie sehr gerne in Fragen des gesamten Kindschaftsrechts, also des Umgangsrechts, des Aufenthaltsbestimmungsrechts und des Sorgerechts.",
+          "Auch berechne ich für Sie den Zugewinnausgleich und den Unterhalt – sei es Kindes-, Trennungs-, nachehelicher oder Elternunterhalt – und setze Ihre Ansprüche durch.",
+          "Sehr viel Erfahrung habe ich auch in Gewaltschutzverfahren."
         ]
       }
     ],
@@ -43,8 +63,10 @@
     "email": "clemm@anwaeltinnen.berlin",
     "areaNotes": {
       "strafverteidigung": [
-        "Strafrecht, insbesondere Nebenklage",
-        "Gewaltschutz"
+        "Strafverteidigung, Nebenklage, Gewaltschutz"
+      ],
+      "familie": [
+        "Trennung und Scheidung, Kindschaftsrecht, Unterhalt"
       ]
     }
   },
