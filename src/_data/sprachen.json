@@ -8,7 +8,7 @@
     "title": "Contact & opening hours",
     "description": "Law office collective anwält*innen berlin, Potsdamer Straße 143, 10783 Berlin – phone, opening hours and directions.",
     "intro": "Welcome to our website. You can reach us through our office or by email.",
-    "note": "The rest of this website is currently available in German only.",
+    "note": "The rest of this website is currently available in German only, but can be read using common translation tools.",
     "labels": {
       "address": "Postal and visiting address",
       "office": "Law office collective",
@@ -64,7 +64,7 @@
     "title": "İletişim ve çalışma saatleri",
     "description": "anwält*innen berlin ortak avukatlık bürosu, Potsdamer Straße 143, 10783 Berlin – telefon, çalışma saatleri ve ulaşım.",
     "intro": "Web sitemize hoş geldiniz. Bize büromuz üzerinden veya e-posta ile ulaşabilirsiniz.",
-    "note": "Web sitemizin diğer bölümleri şu anda yalnızca Almanca olarak sunulmaktadır.",
+    "note": "Web sitemizin diğer bölümleri şu anda yalnızca Almanca olarak sunulmaktadır, ancak yaygın çeviri araçlarıyla okunabilir.",
     "labels": {
       "address": "Posta ve ziyaret adresi",
       "office": "Ortak avukatlık bürosu",
@@ -120,7 +120,7 @@
     "title": "Контакты и часы работы",
     "description": "Адвокатское объединение anwält*innen berlin, Potsdamer Straße 143, 10783 Berlin – телефон, часы работы и как добраться.",
     "intro": "Добро пожаловать на наш сайт. Вы можете связаться с нами через наше бюро или по электронной почте.",
-    "note": "Остальные разделы сайта пока доступны только на немецком языке.",
+    "note": "Остальные разделы сайта пока доступны только на немецком языке, но их можно прочитать с помощью распространённых онлайн-переводчиков.",
     "labels": {
       "address": "Почтовый адрес и адрес для посещений",
       "office": "Адвокатское объединение",
@@ -176,7 +176,7 @@
     "title": "الاتصال وساعات العمل",
     "description": "مكتب المحاميات والمحامين المشترك anwält*innen berlin، Potsdamer Straße 143, 10783 Berlin – الهاتف وساعات العمل وطريقة الوصول.",
     "intro": "مرحباً بكم في موقعنا. يمكنكم التواصل معنا عبر مكتبنا أو عبر البريد الإلكتروني.",
-    "note": "بقية صفحات الموقع متاحة حالياً باللغة الألمانية فقط.",
+    "note": "بقية صفحات الموقع متاحة حالياً باللغة الألمانية فقط، لكن يمكن قراءتها باستخدام أدوات الترجمة الشائعة.",
     "labels": {
       "address": "العنوان البريدي وعنوان الزيارة",
       "office": "مكتب محاماة مشترك",
