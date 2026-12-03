@@ -61,7 +61,7 @@
     });
   });
 
-  document.querySelectorAll('.lang-desktop span:not(.active), .pill[data-lang]').forEach(function (el) {
+  document.querySelectorAll('.lang-desktop span:not(.active)').forEach(function (el) {
     el.style.cursor = 'pointer';
     el.addEventListener('click', function () {
       var lang = this.getAttribute('data-lang') || this.textContent.trim();
@@ -71,6 +71,19 @@
 
   document.addEventListener('click', function (e) {
     if (!langWrap.contains(e.target)) langWrap.classList.remove('open');
+  });
+})();
+
+// Startseite: „Wie wir arbeiten / Über uns“ in der gewählten Sprache zeigen
+(function () {
+  var pills = document.querySelectorAll('.wie .pill[data-l]');
+  var blocks = document.querySelectorAll('.wie .wie-lang');
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function () {
+      var l = this.getAttribute('data-l');
+      blocks.forEach(function (b) { b.hidden = b.getAttribute('data-l') !== l; });
+      pills.forEach(function (p) { p.classList.toggle('active', p === pill); });
+    });
   });
 })();
 

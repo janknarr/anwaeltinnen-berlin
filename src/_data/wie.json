@@ -1,0 +1,72 @@
+[
+  {
+    "code": "DE",
+    "lang": "de",
+    "dir": "ltr",
+    "pill": "Deutsch",
+    "howLabel": "Wie wir arbeiten",
+    "how": "An der Seite unserer Mandant*innen arbeiten wir für die Durchsetzung ihrer Rechte – mit langjährigem Fachwissen und einer starken Bürogemeinschaft. Die Vertretung von Menschen mit Diskriminierungs- und Gewalterfahrungen liegt uns besonders am Herzen.",
+    "aboutLabel": "Über uns",
+    "about": [
+      "Spezialisiert in verschiedenen Rechtsgebieten nutzen wir in der Zusammenarbeit unsere unterschiedlichen Kompetenzen für unsere Mandant*innen. So können wir diese umfassend und themenübergreifend beraten und vertreten.",
+      "Dabei stützen wir uns auf langjährige Erfahrung und ein Netz aus zivilgesellschaftlichen und rechtspolitischen Akteur*innen und Organisationen.",
+      "Zu uns gehört ein Team engagierter Mitarbeitender."
+    ]
+  },
+  {
+    "code": "EN",
+    "lang": "en",
+    "dir": "ltr",
+    "pill": "English",
+    "howLabel": "How we work",
+    "how": "We stand by our clients and work to enforce their rights – with many years of expertise and a strong shared practice. Representing people who have experienced discrimination and violence is particularly close to our hearts.",
+    "aboutLabel": "About us",
+    "about": [
+      "Each of us specialises in different areas of law, and we bring these different strengths together for our clients. This allows us to advise and represent them comprehensively and across legal fields.",
+      "In doing so, we draw on many years of experience and a network of civil-society and legal-policy actors and organisations.",
+      "Our office also includes a team of dedicated staff."
+    ]
+  },
+  {
+    "code": "TR",
+    "lang": "tr",
+    "dir": "ltr",
+    "pill": "Türkçe",
+    "howLabel": "Nasıl çalışıyoruz",
+    "how": "Müvekkillerimizin yanında yer alıyor, haklarının hayata geçirilmesi için çalışıyoruz – uzun yıllara dayanan uzmanlığımız ve güçlü bir ortak büroyla. Ayrımcılığa ve şiddete maruz kalmış kişilerin temsili bizim için özellikle önemlidir.",
+    "aboutLabel": "Hakkımızda",
+    "about": [
+      "Her birimiz farklı hukuk alanlarında uzmanız ve bu farklı yetkinliklerimizi iş birliği içinde müvekkillerimiz için kullanıyoruz. Böylece onlara kapsamlı ve birden fazla hukuk alanını kapsayan danışmanlık ve temsil sunabiliyoruz.",
+      "Bu çalışmada uzun yıllara dayanan deneyimimize ve sivil toplum ile hukuk politikası alanındaki aktör ve kuruluşlardan oluşan bir ağa dayanıyoruz.",
+      "Ekibimizde özverili çalışanlar da yer alıyor."
+    ]
+  },
+  {
+    "code": "RU",
+    "lang": "ru",
+    "dir": "ltr",
+    "pill": "Русский",
+    "howLabel": "Как мы работаем",
+    "how": "Мы стоим на стороне наших доверителей и добиваемся реализации их прав — опираясь на многолетний профессиональный опыт и сильное адвокатское объединение. Нам особенно важно представлять интересы людей, столкнувшихся с дискриминацией и насилием.",
+    "aboutLabel": "О нас",
+    "about": [
+      "Мы специализируемся в разных областях права и в совместной работе используем эти знания в интересах наших доверителей. Это позволяет нам консультировать и представлять их всесторонне, охватывая сразу несколько областей права.",
+      "При этом мы опираемся на многолетний опыт и на сеть общественных и правозащитных организаций и участников правовой политики.",
+      "В нашем бюро также работает команда преданных своему делу сотрудников."
+    ]
+  },
+  {
+    "code": "AR",
+    "lang": "ar",
+    "dir": "rtl",
+    "pill": "العربية",
+    "howLabel": "كيف نعمل",
+    "how": "نقف إلى جانب موكّلينا وموكّلاتنا ونعمل على إنفاذ حقوقهم – بخبرة مهنية تمتد لسنوات طويلة ومكتب مشترك قوي. ويهمّنا بشكل خاص تمثيل الأشخاص الذين تعرّضوا للتمييز والعنف.",
+    "aboutLabel": "من نحن",
+    "about": [
+      "نحن متخصصون في مجالات قانونية مختلفة، ونوظّف في عملنا المشترك كفاءاتنا المتنوعة لصالح موكّلينا وموكّلاتنا. وبذلك نستطيع تقديم المشورة والتمثيل لهم بصورة شاملة تتجاوز حدود المجال القانوني الواحد.",
+      "ونستند في ذلك إلى خبرة طويلة وشبكة من الجهات الفاعلة والمنظمات في المجتمع المدني والسياسة القانونية.",
+      "ويضم مكتبنا أيضاً فريقاً من الموظفين المتفانين."
+    ]
+  }
+]

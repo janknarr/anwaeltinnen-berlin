@@ -32,16 +32,18 @@ layout: base.njk
   </div>
 </section>
 
-<section class="wie fade-up">
-  <div class="wie-label">Wie wir arbeiten</div>
+<section class="wie fade-up" id="ueber-uns">
+  {% for w in wie %}
+  <div class="wie-lang" data-l="{{ w.code }}" lang="{{ w.lang }}" dir="{{ w.dir }}"{% if not loop.first %} hidden{% endif %}>
+    <div class="wie-label">{{ w.howLabel }}</div>
+    <div class="wie-text"><p>{{ w.how }}</p></div>
+    <div class="wie-label">{{ w.aboutLabel }}</div>
+    <div class="wie-text">{% for t in w.about %}<p>{{ t }}</p>{% endfor %}</div>
+  </div>
+  {% endfor %}
   <div class="wie-text">
-    An der Seite unserer Mandant*innen arbeiten wir für die Durchsetzung ihrer Rechte – mit langjährigem Fachwissen und einer starken Bürogemeinschaft. Die Vertretung von Menschen mit Diskriminierungs- und Gewalterfahrungen liegt uns besonders am Herzen.
     <div class="pills">
-      <span class="pill active">Deutsch</span>
-      <span class="pill" data-lang="EN">English</span>
-      <span class="pill" data-lang="TR">Türkçe</span>
-      <span class="pill" data-lang="RU">Русский</span>
-      <span class="pill" data-lang="AR">عربى</span>
+      {% for w in wie %}<button type="button" class="pill{% if loop.first %} active{% endif %}" data-l="{{ w.code }}" lang="{{ w.lang }}">{{ w.pill }}</button>{% endfor %}
     </div>
   </div>
 </section>
