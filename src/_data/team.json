@@ -108,32 +108,6 @@
     "email": "kroepfl@anwaeltinnen.berlin"
   },
   {
-    "slug": "mareike-sierk",
-    "name": "Mareike Sierk",
-    "initials": "MS",
-    "published": true,
-    "photo": "mareike-sierk",
-    "areas": [
-      "strafverteidigung",
-      "familie"
-    ],
-    "focus": [
-      "Strafrecht, insbesondere Nebenklage",
-      "Familienrecht",
-      "Gewaltschutz"
-    ],
-    "since": "",
-    "titles": [],
-    "bio": [],
-    "stations": [],
-    "membershipsIntro": "",
-    "memberships": [],
-    "languages": "",
-    "phone": "",
-    "phoneHref": "",
-    "email": ""
-  },
-  {
     "slug": "leo-passler",
     "name": "Leo Paßler",
     "initials": "LP",
@@ -192,6 +166,32 @@
     "phone": "030 39 80 86 62",
     "phoneHref": "+493039808662",
     "email": "mail@barbara-petersen.de"
+  },
+  {
+    "slug": "mareike-sierk",
+    "name": "Mareike Sierk",
+    "initials": "MS",
+    "published": true,
+    "photo": "mareike-sierk",
+    "areas": [
+      "strafverteidigung",
+      "familie"
+    ],
+    "focus": [
+      "Strafrecht, insbesondere Nebenklage",
+      "Familienrecht",
+      "Gewaltschutz"
+    ],
+    "since": "",
+    "titles": [],
+    "bio": [],
+    "stations": [],
+    "membershipsIntro": "",
+    "memberships": [],
+    "languages": "",
+    "phone": "",
+    "phoneHref": "",
+    "email": ""
   },
   {
     "slug": "inken-stern",
