@@ -371,3 +371,8 @@ nav a.logo { color: inherit; }
 footer, footer a { color: #77757c; }
 .rg-arrow { color: #9d9ba2; }
 .section-label { color: rgba(255,255,255,0.55); }
+
+/* Footer als eigener dunkler Abschluss, damit er sich auf jeder Seite vom Inhalt darüber absetzt */
+footer { background: #29282d; border-top: 0; }
+footer, footer a { color: rgba(255, 255, 255, 0.6); }
+footer a:hover { color: #fff; }
