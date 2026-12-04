@@ -86,7 +86,7 @@
 {% if not hideContact %}{% include "contact-section.njk" %}{% endif %}
 
 <footer{% if lp and lp.dir == "rtl" %} dir="rtl"{% endif %}>
-  <span dir="ltr">© {{ site.name }}</span>
+  <span dir="ltr">© Bürogemeinschaft {{ site.name }}</span>
   <div><a href="/impressum/">{{ lp.footer.impressum if lp else 'Impressum' }}</a><a href="/datenschutz/">{{ lp.footer.datenschutz if lp else 'Datenschutz' }}</a><a href="/downloads/">{{ lp.footer.downloads if lp else 'Downloads' }}</a></div>
 </footer>
 
