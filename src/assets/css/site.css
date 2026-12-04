@@ -353,3 +353,14 @@ blockquote { max-width: 640px; text-wrap: balance; }
 
 /* Porträts farbig, neu gegradet (ohne Sepiastich) */
 .tc-img, .person-photo img { filter: none; }
+
+/* Grautöne dunkler für bessere Lesbarkeit, vor allem auf den Farbflächen */
+nav a, .nav-dropdown a, .mob-lang-opt, .mob-submenu a { color: #55535a; }
+nav a.logo { color: inherit; }
+.lang { color: #8b8990; }
+.eyebrow, .wie-label, cite, .k-label, .crumb, .block-label, .facts-band .block-label, .rg-label { color: #6b6970; }
+.k-item span, .hours dt, .timeline dt { color: #6b6970; }
+.pill { color: #5f5d64; }
+footer, footer a { color: #77757c; }
+.rg-arrow { color: #9d9ba2; }
+.section-label { color: rgba(255,255,255,0.55); }

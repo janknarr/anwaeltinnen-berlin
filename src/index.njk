@@ -18,7 +18,7 @@ layout: base.njk
 </div>
 
 <section class="rg-section fade-up" id="rechtsgebiete">
-  <div style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;color:#aaa;margin-bottom:1.5rem;">Unsere Rechtsgebiete</div>
+  <div class="rg-label" style="font-size:14px;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1.5rem;">Unsere Rechtsgebiete</div>
   {% for a in rechtsgebiete %}
   <a class="rg-item" href="/rechtsgebiete/{{ a.slug }}/"><span class="rg-name"><span class="dot dot-pulse" style="--c:{{ a.color }};animation-delay:{{ loop.index0 * 1.2 }}s"></span>{{ a.name }}</span><span class="rg-arrow">→</span></a>
   {% endfor %}
