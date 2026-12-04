@@ -351,5 +351,5 @@ blockquote { max-width: 640px; text-wrap: balance; }
 .mobile-drawer ul li, .mobile-drawer ul li:first-child { border-color: #ecebee; }
 .nav-dropdown a:hover, .mob-lang-opt:hover { background: #f5f4f7; }
 
-/* Porträts schwarz-weiß wie im Hero */
-.tc-img, .person-photo img { filter: grayscale(1) contrast(1.05); }
+/* Porträts farbig, neu gegradet (ohne Sepiastich) */
+.tc-img, .person-photo img { filter: none; }
