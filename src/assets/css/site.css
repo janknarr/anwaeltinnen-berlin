@@ -371,3 +371,7 @@ nav a.logo { color: inherit; }
 footer, footer a { color: #77757c; }
 .rg-arrow { color: #9d9ba2; }
 .section-label { color: rgba(255,255,255,0.55); }
+
+/* Kontaktblock auf Impressum, Datenschutz und Downloads im Türkis der Startseite */
+.kontakt.kontakt-tint { background: #e6eeee; padding-top: 3rem; margin-top: 2rem; }
+.mob-submenu { background: #f5f4f7; }
