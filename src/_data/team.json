@@ -194,15 +194,60 @@
     ],
     "since": "",
     "titles": [],
-    "bio": [],
+    "bio": [
+      {
+        "text": [
+          "Ich setze mich für das Recht auf Bewegungsfreiheit für alle Menschen ein. Als Rechtsanwält*in unterstütze ich Menschen dabei, ihre Rechte gegenüber staatlichen Behörden und Gerichten durchzusetzen. Dabei sind mir eine solidarische Zusammenarbeit, eine Beratung auf Augenhöhe und die Berücksichtigung der individuellen Lebenssituationen meiner Mandantinnen wichtig.",
+          "Meine Beratung ist rassismus- und machtkritisch ausgerichtet. Ich nehme gesellschaftliche Machtverhältnisse und Diskriminierungserfahrungen ernst und möchte ihnen auch in meiner anwaltlichen Arbeit Rechnung tragen."
+        ]
+      },
+      {
+        "title": "Asyl- und Aufenthaltsrecht",
+        "text": [
+          "Ich berate und vertrete Sie im Asyl- und Aufenthaltsrecht in Berlin und bundesweit. Meine Tätigkeit umfasst insbesondere folgende Bereiche:"
+        ],
+        "list": [
+          "Vorbereitung auf die Anhörung beim Bundesamt für Migration und Flüchtlinge (BAMF)",
+          "Vertretung in Zuständigkeitsverfahren nach der AMM-VO und der Dublin-III-Verordnung",
+          "Klagen gegen ablehnende Asylbescheide",
+          "gerichtliche Eilverfahren",
+          "aufenthaltsrechtliche Perspektiven nach einem negativen Asylbescheid",
+          "Aufenthaltserlaubnisse aus familiären Gründen",
+          "Aufenthaltstitel für Arbeit, Selbstständigkeit und Arbeitssuche",
+          "Aufenthaltstitel für Ausbildung, Studium und Sprachkurse",
+          "Niederlassungserlaubnisse",
+          "Fragen zu Duldung und Aufenthaltsbeendigung",
+          "Rechtsschutz gegen Ausweisungen",
+          "Einbürgerungsverfahren"
+        ],
+        "after": [
+          "Darüber hinaus übernehme ich im Rahmen migrationsrechtlicher Mandate auch die Vertretung in sozialrechtlichen Angelegenheiten nach dem Asylbewerberleistungsgesetz (AsylbLG)."
+        ]
+      },
+      {
+        "title": "Beratungssprachen",
+        "text": [
+          "Ich berate Sie auf Deutsch, Englisch und Französisch. Wenn Sie keine dieser Sprachen ausreichend sprechen, können Sie eine dolmetschende Person zum Gespräch mitbringen. Falls Sie niemanden kennen, unterstütze ich Sie gerne bei der Suche nach einer geeigneten Übersetzungsmöglichkeit."
+        ]
+      }
+    ],
     "stations": [],
     "membershipsIntro": "",
-    "memberships": [],
-    "languages": "",
+    "memberships": [
+      "Ich bin Mitglied im <a href=\"https://www.rav.de/\">Republikanischen Anwältinnen- und Anwälteverein (RAV e.V.)</a>.",
+      "Im Rahmen des Beratungsprojekts Romano Sfato der Hildegard-Lagrenne-Stiftung berate ich zu migrations- und sozialrechtlichen Fragen. Das Projekt richtet sich an nach Berlin geflüchtete Menschen, insbesondere an schutzsuchende Roma* aus Drittstaaten.",
+      "Neben meiner anwaltlichen Tätigkeit gebe ich sehr gerne Fortbildungen zu asyl- und aufenthaltsrechtlichen Themen."
+    ],
+    "languages": "Deutsch, Englisch und Französisch",
     "phone": "",
     "phoneHref": "",
     "email": "passler@anwaeltinnen.berlin",
-    "areaNotes": {}
+    "areaNotes": {},
+    "quote": {
+      "text": "Borders are those invented lines drawn with ash on maps and sewn into the ground by bullets.",
+      "author": "Mosab Abu Toha",
+      "lang": "en"
+    }
   },
   {
     "slug": "barbara-petersen",

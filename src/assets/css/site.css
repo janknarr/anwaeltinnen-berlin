@@ -375,3 +375,11 @@ footer, footer a { color: #77757c; }
 /* Kontaktblock auf Impressum, Datenschutz und Downloads im Türkis der Startseite */
 .kontakt.kontakt-tint { background: #e6eeee; padding-top: 3rem; margin-top: 2rem; }
 .mob-submenu { background: #f5f4f7; }
+/* Teamseiten: persönliches Zitat und Aufzählungen im Fließtext */
+.person-quote { margin: 1.25rem 0 1.75rem; max-width: none; text-align: left; font-size: clamp(17px, 1.35vw, 21px); line-height: 1.55; font-style: italic; color: #1a1a18; text-wrap: balance; }
+.person-quote cite { display: block; margin-top: 0.6rem; font-style: normal; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+.prose .dash-list { list-style: none; margin: 0.8em 0; padding: 0; }
+.prose .dash-list li { position: relative; padding-left: 1.3em; }
+.prose .dash-list li + li { margin-top: 0.25em; }
+.prose .dash-list li::before { content: "–"; position: absolute; left: 0; color: #888; }
+.person h1 + .prose { margin-top: 1.5rem; }

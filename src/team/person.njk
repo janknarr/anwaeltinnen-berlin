@@ -16,9 +16,16 @@ eleventyComputed:
       <div>
         <h1>{{ p.name }}</h1>
 
+        {% if p.quote %}
+        <blockquote class="person-quote"{% if p.quote.lang %} lang="{{ p.quote.lang }}"{% endif %}>
+          <p>„{{ p.quote.text }}“</p>
+          <cite>— {{ p.quote.author }}</cite>
+        </blockquote>
+        {% endif %}
+
         {% for sec in p.bio %}
-        <h2>{{ sec.title }}</h2>
-        <div class="prose">{% for b in sec.text %}<p>{{ b | safe }}</p>{% endfor %}</div>
+        {% if sec.title %}<h2>{{ sec.title }}</h2>{% endif %}
+        <div class="prose">{% for b in sec.text %}<p>{{ b | safe }}</p>{% endfor %}{% if sec.list %}<ul class="dash-list">{% for li in sec.list %}<li>{{ li | safe }}</li>{% endfor %}</ul>{% endif %}{% for b in sec.after %}<p>{{ b | safe }}</p>{% endfor %}</div>
         {% endfor %}
 
         {% if p.stations.length %}
