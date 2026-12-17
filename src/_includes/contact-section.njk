@@ -1,5 +1,5 @@
 <section class="kontakt fade-up{% if contactTint %} kontakt-tint{% endif %}" id="kontakt">
-  <div class="kontakt-inner">
+  <div class="kontakt-inner"{% if page.url == "/" %} data-l="DE"{% endif %}>
     <div>
       <div class="k-label">Kontakt</div>
       <div class="k-item"><span>Telefon</span><p><a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a></p></div>
@@ -15,4 +15,22 @@
       {% for h in site.hours %}<div class="k-item"><span>{{ h.days }}</span><p>{{ h.time }}</p></div>{% endfor %}
     </div>
   </div>
+  {# Startseite: derselbe Block in den anderen Sprachen, umgeschaltet über die Sprach-Buttons bei „Über uns“ #}
+  {% if page.url == "/" %}{% for x in sprachen %}
+  <div class="kontakt-inner" data-l="{{ x.code }}" lang="{{ x.lang }}" dir="{{ x.dir }}" hidden>
+    <div>
+      <div class="k-label">{{ x.labels.contact }}</div>
+      <div class="k-item"><span>{{ x.labels.phone }}</span><p><a href="tel:{{ site.phoneHref }}" dir="ltr">{{ site.phone }}</a></p></div>
+      <div class="k-item"><span>{{ x.labels.email }}</span><p>{{ x.labels.mailNote }} <span dir="ltr" style="display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;margin:0">{{ x.mailPattern }}</span></p></div>
+      <div class="k-item">
+        <span>{{ x.labels.addressShort }}</span>
+        <p><span dir="ltr" style="display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;margin:0">{{ site.address.line1 }}<br>{{ site.address.line2 }} {{ site.address.district }}</span></p>
+      </div>
+    </div>
+    <div>
+      <div class="k-label">{{ x.labels.hours }}</div>
+      {% for h in x.hours %}<div class="k-item"><span>{{ h[0] }}</span><p>{{ h[1] }}</p></div>{% endfor %}
+    </div>
+  </div>
+  {% endfor %}{% endif %}
 </section>

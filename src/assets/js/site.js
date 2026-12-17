@@ -54,7 +54,7 @@
 // Startseite: „Wie wir arbeiten / Über uns“ in der gewählten Sprache zeigen
 (function () {
   var pills = document.querySelectorAll('.wie .pill[data-l]');
-  var blocks = document.querySelectorAll('.wie .wie-lang');
+  var blocks = document.querySelectorAll('.wie .wie-lang, .kontakt-inner[data-l]');
   pills.forEach(function (pill) {
     pill.addEventListener('click', function () {
       var l = this.getAttribute('data-l');

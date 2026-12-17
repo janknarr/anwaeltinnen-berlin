@@ -19,7 +19,9 @@
       "mailNote": "Please contact the respective lawyer directly at:",
       "hours": "Opening hours",
       "access": "Getting here",
-      "transit": "Public transport"
+      "transit": "Public transport",
+      "contact": "Contact",
+      "addressShort": "Address"
     },
     "hours": [
       [
@@ -75,7 +77,9 @@
       "mailNote": "Lütfen doğrudan ilgili avukata şu adresten ulaşın:",
       "hours": "Çalışma saatleri",
       "access": "Ulaşım",
-      "transit": "Toplu taşıma"
+      "transit": "Toplu taşıma",
+      "contact": "İletişim",
+      "addressShort": "Adres"
     },
     "hours": [
       [
@@ -131,7 +135,9 @@
       "mailNote": "Пожалуйста, обращайтесь напрямую к нужному адвокату по адресу:",
       "hours": "Часы работы",
       "access": "Как нас найти",
-      "transit": "Общественный транспорт"
+      "transit": "Общественный транспорт",
+      "contact": "Контакты",
+      "addressShort": "Адрес"
     },
     "hours": [
       [
@@ -187,7 +193,9 @@
       "mailNote": "يرجى التواصل مباشرةً مع المحامية أو المحامي المعني عبر:",
       "hours": "ساعات العمل",
       "access": "الوصول إلينا",
-      "transit": "المواصلات العامة"
+      "transit": "المواصلات العامة",
+      "contact": "الاتصال",
+      "addressShort": "العنوان"
     },
     "hours": [
       [
