@@ -340,3 +340,7 @@ blockquote { max-width: 640px; text-wrap: balance; }
 .prose .dash-list li + li { margin-top: 0.25em; }
 .prose .dash-list li::before { content: "–"; position: absolute; left: 0; color: #888; }
 .person h1 + .prose { margin-top: 1.5rem; }
+
+/* Kontaktblock der Startseite in mehreren Sprachen: nur die gewählte zeigen */
+.kontakt-inner[hidden] { display: none; }
+.kontakt-inner[dir="rtl"] .k-label, .kontakt-inner[dir="rtl"] .k-item span { letter-spacing: 0; }
